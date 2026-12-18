@@ -99,10 +99,13 @@
     "target:start": "node package-command.cjs target:start"
   },
   "dependencies": {
-    "electron": "43.2.0"
+    "electron": "43.10.0"
   },
   "devDependencies": {
     "@types/node": "22.20.1",
     "typescript": "7.0.2"
+  },
+  "overrides": {
+    "undici": "7.30.1"
   }
 }
